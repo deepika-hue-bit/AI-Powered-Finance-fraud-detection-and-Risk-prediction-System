@@ -1,0 +1,67 @@
+{
+  "best_model": "Logistic Regression",
+  "selection_justification": "Best model selected: Logistic Regression. For fraud detection (severe class imbalance), selection prioritized F1 Score (0.0277), ROC AUC (0.5268), and Recall (0.5159) via weighted Selection Score (0.3239; weights F1=0.4, AUC=0.3, Recall=0.3). Accuracy (0.5434) was de-emphasized because a majority classifier can look strong while missing rare fraud events.",
+  "selection_weights": {
+    "f1": 0.4,
+    "roc_auc": 0.3,
+    "recall": 0.3
+  },
+  "best_metrics": {
+    "Accuracy": 0.5434,
+    "Precision": 0.014223194748358862,
+    "Recall": 0.5158730158730159,
+    "F1 Score": 0.02768313458262351,
+    "ROC AUC": 0.5268060096903524,
+    "Selection Score": 0.3238769615020599
+  },
+  "all_models": [
+    {
+      "Rank": 1,
+      "Model": "Logistic Regression",
+      "Accuracy": 0.5434,
+      "Precision": 0.014223194748358862,
+      "Recall": 0.5158730158730159,
+      "F1 Score": 0.02768313458262351,
+      "ROC AUC": 0.5268060096903524,
+      "Selection Score": 0.3238769615020599
+    },
+    {
+      "Rank": 2,
+      "Model": "XGBoost",
+      "Accuracy": 0.9874,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1 Score": 0.0,
+      "ROC AUC": 0.5032673592021374,
+      "Selection Score": 0.15098020776064122
+    },
+    {
+      "Rank": 3,
+      "Model": "Random Forest",
+      "Accuracy": 0.9874,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1 Score": 0.0,
+      "ROC AUC": 0.4801161299034501,
+      "Selection Score": 0.14403483897103503
+    }
+  ],
+  "data_shapes": {
+    "X_train": [
+      78992,
+      40
+    ],
+    "X_test": [
+      10000,
+      40
+    ],
+    "y_train_distribution": {
+      "0": 39496,
+      "1": 39496
+    },
+    "y_test_distribution": {
+      "0": 9874,
+      "1": 126
+    }
+  }
+}
